@@ -59,7 +59,10 @@ body {
 .navigation {
     background-color: #457b9d;
     padding: 15px;
-    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
 }
 
 .navigation a {
@@ -67,8 +70,7 @@ body {
     color: white;
     text-decoration: none;
     padding: 10px;
-    border: radius 8px;
-    margin: 15px;
+    margin: 0;
     border-radius: 5px;
 }
 
@@ -82,6 +84,17 @@ h2 {
 
 img {
     border-radius: 10px;
+}
+
+img,
+video,
+audio {
+    max-width: 100%;
+}
+
+img,
+video {
+    height: auto;
 }
 
 form {
@@ -114,7 +127,6 @@ button {
 
 button:hover {
     background-color: #457b9d;
-    border: radius 8px;
 }
 
 .footer {
@@ -123,4 +135,20 @@ button:hover {
     text-align: center;
     padding: 15px;
     margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .header {
+        padding: 20px 14px;
+    }
+
+    .content {
+        width: auto;
+        margin: 12px;
+        padding: 16px;
+    }
+
+    form {
+        width: 100%;
+    }
 }

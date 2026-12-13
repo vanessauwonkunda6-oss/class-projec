@@ -8,7 +8,7 @@ document.getElementById("ageButton").addEventListener("click", function() {
 
     let result = document.getElementById("ageResult");
 
-    if (birthYear === 0 || birthYear < 1900 || birthYear > currentYear) {
+    if (!Number.isInteger(birthYear) || birthYear < 1900 || birthYear > currentYear) {
         result.textContent = "Error: Enter a valid year of birth.";
     } else {
         let age = currentYear - birthYear;
@@ -56,6 +56,11 @@ document.getElementById("tableButton").addEventListener("click", function() {
     }
 
     let number = Number(numberInput);
+
+    if (!Number.isFinite(number)) {
+        result.textContent = "Please enter a valid number.";
+        return;
+    }
 
     let table = "<h3>Multiplication Table of " + number + "</h3>";
 
